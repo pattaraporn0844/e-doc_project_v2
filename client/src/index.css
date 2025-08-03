@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+@import "tailwindcss";
+
+
+:root {
+  color-scheme: light dark;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "Sarabun", "Roboto",
+   "Inter", system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 300;
+  background-color:#fdf6f0;
+  margin: 0 auto;
+
+  /* bg-[#FAF5F5] */
+  
+  /* display: flex;
+  place-items: center; */
+}
+
+
+/* ----------------admin----------------------- */
+
+.custom-slant {
+  border-top-left-radius: 38px;
+  clip-path: polygon(18% 0%, 100% 0%, 100% 100%, 0% 100%);
+   /* ปรับค่าตามที่ต้องการ */
+}
+
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/*  สีในกรอบ เพิ่มชื่อ */
+.green-textfield .MuiInputLabel-root.Mui-focused {
+  color: #982c43; /* สี Label เมื่อ Focus */
+}
+.green-textfield .MuiOutlinedInput-root:hover fieldset {
+  border-color: #8C1730; /* สีกรอบเมื่อ Hover */
+}
+.green-textfield .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #8C1730; /* สีกรอบเมื่อ Focus */
+}
+
+
+
+/*  สีตอนเลือกสาขาในการเพิ่มชื่อ */
+.green-form-control .MuiInputLabel-root.Mui-focused {
+  transform: translate(14px, -22px) ;} /* ปรับตำแหน่ง Label เมื่อโฟกัส */
+.green-form-control .MuiInputLabel-root.Mui-focused {
+  color: #982c43; /* สี Label เมื่อ Focus */
+}
+.green-form-control .MuiOutlinedInput-root:hover fieldset {
+  border-color: #8C1730; /* สีกรอบเมื่อ Hover */
+}
+
+.green-form-control .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #8C1730; /* สีกรอบเมื่อ Focus */
+}
+
+.green-form-control .MuiOutlinedInput-root.Mui-focused .MuiSelect-icon {
+  color: #8C1730; /* สีของไอคอน */
+}
+
+
+
+
+
+
+
+/* ปรับแต่งปฏิทิน react-calendar */
+.react-calendar {
+  border-radius: 4px;
+  } 
+
+
+
+
+/* ปรับสีพื้นหลังของตัวปฏิทินทั้งหมด */
+
+
+/* ซ่อนจุดใต้ชื่อวัน (จ อ พ พฤ ศ ส อา) */
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none !important;
+   /* สีม่วงเข้มกว่า */
+  color: #611e14 !important;
+}
+
+
+/* เปลี่ยนสีพื้นหลังของวันนี้ */
+.react-calendar__tile--now {
+  background: oklch(0.941 0.03 12.58)   !important;
+  color: black !important;
+  border-radius: 8px; /* ให้เป็นวงกลม */
+}
+
+
+/* เปลี่ยนพื้นหลังของเดือนที่เลือกเป็นสีม่วง */
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+  background: #8C1730!important; /* สีม่วง */
+  color: white !important;
+  border-radius: 8px;
+}
+
+
+/* เปลี่ยนสีพื้นหลังเป็นเขียวเมื่อโฮเวอร์ */
+.react-calendar__tile:hover {
+  background: oklch(0.808 0.114 19.571)!important; /* สีเขียว */
+  color: white !important;
+  border-radius: 8px;
+}
+
+
+
+/* เปลี่ยนพื้นหลังของแถบเดือนและปี (navigation bar) เป็นสีม่วง */
+.react-calendar__navigation {
+  background: #8C1730 !important; /* สีม่วง */
+  border-top-left-radius: 4px; /* 0.5rem (8px) */
+border-top-right-radius: 4px; /* 0.5rem (8px) */
+color: white !important;
+}
+
+/* เอาสีเทาออกตอนกดเลือกเดือนหรือพ.ศ. */
+.react-calendar__navigation button:enabled:focus,
+.react-calendar__navigation button:enabled:hover {
+  background: transparent !important;
+}
+
+
+/* ป้องกันสีเทาตอนกดเลือกช่วง พ.ศ. */
+.react-calendar__navigation__label:enabled:focus,
+.react-calendar__navigation__label:enabled:hover {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* เอาสีเทาออกจากหัวข้อ พ.ศ. */
+.react-calendar__navigation__label {
+  background: transparent !important;
+  color: white !important;
+  box-shadow: none !important;
+}
+
+
+
+
+
+
